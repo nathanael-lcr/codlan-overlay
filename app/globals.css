@@ -5,6 +5,18 @@
   --foreground: #171717;
 }
 
+@font-face {
+  font-family: 'GT Proelium';
+  src: url('/fonts/GTProeliumItalic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+.font-gt {
+  font-family: 'GT Proelium', sans-serif;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

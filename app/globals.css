@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -12,6 +13,7 @@
   font-style: italic;
   font-display: swap;
 }
+
 
 .font-gt {
   font-family: 'GT Proelium', sans-serif;

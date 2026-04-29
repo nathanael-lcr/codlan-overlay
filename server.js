@@ -17,8 +17,9 @@ let state = {
   scoreB: 0,
   bo3: false,
   score: false,
-  game: "",
-  bracket: "",
+  game: "Counter-Strike",
+  bracket: "Demi-Finale",
+  showType: true,
 };
 
 app.prepare().then(() => {

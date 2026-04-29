@@ -39,7 +39,7 @@ export default function Overlay() {
             " text-lg text-black absolute text-center mt-2 w-48"
           }
         >
-          COD'LAN
+          <span className="font-thin">COD'LAN</span>
         </div>
         {data.score ? (
           <div
